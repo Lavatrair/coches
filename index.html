@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Coches</h1>
+    <script>
+        class Coche{
+            constructor(marca,modelo,precio,matriculado){
+              this.marca=marca;
+              this.modelo=modelo;
+              this.precio=precio;
+              this.matriculado=matriculado;
+            }
+       
+            describir(){
+            alert("El precio del" +this.marca+ "" +this.modelo+ "es" +this.precio)
+        }
+ }
+        
+
+        let coche2={
+            marca: "Seat",
+            modelo: "Leon",
+            precio: 25000,
+            matriculado: false
+        }
+        let coche1= new Coche("Renolt", "Clio", 20000,true);
+        coche1.describir();
+        let coche3= new Coche ("Fiat","Panda", 15000,false);
+        coche3.describir();
+
+        class Ordenador {
+            constructor(procesador,modelo,precio,valor) {
+                this.procesador=procesador
+                this.modelo=modelo
+                this.precio=precio
+                this.valor=valor
+            }
+            describir(){
+            alert("El precio del" +this.procesador+ "" +this.modelo+ "es" +this.precio)
+        }
+   
+    }
+    let ordenador1= new Ordenador("intel i5", "windows", 500,true);
+        ordenador1.describir();
+    let ordenador2= new Ordenador("intel i9", "linux", 300,false);
+        ordenador2.descriibir();
+    </script>
+</body>
+</html>
